@@ -6,6 +6,7 @@ import syshMakerLogo from "~/assets/links/syshmaker.jpg";
 import scaictLogo from "~/assets/links/scaict.png";
 import yemoguLogo from "~/assets/links/yemogu810.png";
 import yxmagazineLogo from "~/assets/links/yingxiangmagazine.jpg";
+import useurbrain01Logo from "~/assets/links/use_your_brain_01.jpg"
 
 export const links: Links[] = [
   {
@@ -151,7 +152,7 @@ export const links: Links[] = [
   },
   {
     name: "腦子有動研究所",
-    image: undefined,
+    image: useurbrain01Logo,
     description:
       "《台中最大七校九社創客科學電研聯合交流》 \
       主辦學校：西苑高中、台中高工、台中女中、豐原高中、台中二中、文華高中、台中一中",
@@ -163,7 +164,7 @@ export const links: Links[] = [
         url: "https://www.instagram.com/use_your_brain.01/",
       },
     ],
-    color: "#000",
+    color: "#011459",
   },
   {
     name: "映像刊",
