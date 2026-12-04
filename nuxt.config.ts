@@ -4,7 +4,13 @@ import { siteConfig } from "./app/config/site";
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  modules: ["nuxt-svgo", "@nuxt/fonts", "@comark/nuxt", "oxc-nuxt"],
+  modules: [
+    "nuxt-svgo",
+    "@nuxt/fonts",
+    "@comark/nuxt",
+    "oxc-nuxt",
+    "@nuxt/scripts",
+  ],
   components: [
     {
       path: "~/components",
@@ -42,6 +48,15 @@ export default defineNuxtConfig({
         { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
         { rel: "stylesheet", href: "https://font.emtech.cc/css/GlowSansTCCom" }, // font.emtech.cc
       ],
+    },
+  },
+
+  scripts: {
+    registry: {
+      googleTagManager: {
+        id: "GTM-5MGWP4NR",
+        trigger: "onNuxtReady",
+      },
     },
   },
 });
