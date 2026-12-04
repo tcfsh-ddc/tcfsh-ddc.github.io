@@ -10,6 +10,7 @@ export default defineNuxtConfig({
     "@comark/nuxt",
     "oxc-nuxt",
     "@nuxt/scripts",
+    "@nuxtjs/sitemap",
   ],
   components: [
     {

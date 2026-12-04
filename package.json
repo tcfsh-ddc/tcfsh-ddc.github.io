@@ -21,6 +21,7 @@
   "dependencies": {
     "@nuxt/fonts": "1.0.1",
     "@nuxt/scripts": "2.0.0-beta.18",
+    "@nuxtjs/sitemap": "9.3.0",
     "@phosphor-icons/vue": "^2.2.1",
     "@tailwindcss/vite": "^4.3.3",
     "@unhead/vue": "^3.5.5",
