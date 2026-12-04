@@ -3,3 +3,4 @@ allowBuilds:
   esbuild: true
   pnpm: true
   ttf2woff2: true
+  vue-demi: true

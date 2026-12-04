@@ -12,15 +12,20 @@ export default defineNuxtConfig({
     "@nuxt/scripts",
     "@nuxtjs/sitemap",
   ],
+
   components: [
     {
       path: "~/components",
       extensions: ["vue"],
     },
   ],
+
   compatibilityDate: "2025-07-15",
+
   devtools: { enabled: true },
+
   css: ["@/assets/css/global.css"],
+
   vite: {
     plugins: [tailwindcss(), base64Loader],
 
@@ -59,5 +64,10 @@ export default defineNuxtConfig({
         trigger: "onNuxtReady",
       },
     },
+  },
+
+  site: {
+    url: "https://tcfsh-ddc.github.io/",
+    name: "臺中一中數位創作研究社",
   },
 });
